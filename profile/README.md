@@ -1,4 +1,4 @@
-<img src="./assets/afandi-profile/hero.png" width="100%" alt="AFANDI e.U. · Moodle, Integration und IT · Husam Afandi">
+
 
 
 **[Deutsch](#de)** · **[English](#en)** · [afandi.org](https://afandi.org) · [kontakt@afandi.org](mailto:kontakt@afandi.org)
